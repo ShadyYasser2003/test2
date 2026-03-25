@@ -1,0 +1,29 @@
+# robots.txt for SOFCore Systems
+# https://sofcoresystems.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin pages
+Disallow: /admin/
+Disallow: /admin/login
+
+# Allow all other pages
+Allow: /
+Allow: /about
+Allow: /services
+Allow: /portfolio
+Allow: /blog
+Allow: /testimonials
+Allow: /join-us
+Allow: /contact-us
+
+# Sitemaps
+Sitemap: https://sofcoresystems.com/sitemap.xml
+
+# Crawl-delay (optional - helps prevent server overload)
+Crawl-delay: 1
+
+# Block specific bots (optional - uncomment if needed)
+# User-agent: BadBot
+# Disallow: /

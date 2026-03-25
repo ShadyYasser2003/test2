@@ -1,0 +1,242 @@
+You are working on a professional React + Vite + TypeScript project for a software company called **SOFCore Systems**.
+
+Your task is to implement a **complete SEO structure and technical optimization** for the project while keeping it fully compatible with the existing SEO architectuture.
+
+The project already contains two SEO utilities:
+
+* `SEO.tsx` (React Helmet based SEO component)
+* `StructuredData.tsx` (Schema.org structured data implementation)
+
+You must integrate everything with these existing files and NOT create conflicting SEO logic.
+
+The official domain of the website is:
+
+https://sofcoresystems.com
+
+All canonical URLs, structured data, sitemap links, and metadata must use this domain.
+
+---
+
+# 1 — Create sitemap.xml
+
+Generate a professional `sitemap.xml` file and place it inside the **public folder**.
+
+The sitemap must include the main website pages such as:
+
+* /
+* /about
+* /services
+* /portfolio
+* /blog
+* /contact-us
+* /join-us
+* /testimonials
+
+Each URL should include:
+
+* loc
+* lastmod
+* changefreq
+* priority
+
+Example format:
+
+```xml
+<url>
+  <loc>https://sofcoresystems.com/services</loc>
+  <lastmod>2026-01-01</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>0.8</priority>
+</url>
+```
+
+The sitemap must be optimized for Google crawling.
+
+---
+
+# 2 — Ensure SEO compatibility
+
+Make sure the sitemap, metadata, and page structure are **fully aligned with the existing files:**
+
+* SEO.tsx
+* StructuredData.tsx
+
+Ensure the following:
+
+• canonical URLs match the domain
+• metadata is consistent across pages
+• structured data works correctly
+• OpenGraph URLs reference the same domain
+
+---
+
+# 3 — Configure domain references
+
+Replace any existing domain references in the project with:
+
+https://sofcoresystems.com
+
+Ensure it is used in:
+
+* OpenGraph tags
+* Twitter cards
+* structured data schemas
+* canonical URLs
+* sitemap.xml
+* image URLs
+
+---
+
+# 4 — Social media configuration
+
+Set the official brand name for social media as:
+
+SOFCore Systems
+
+Add placeholders for the following profiles:
+
+Facebook
+LinkedIn
+Twitter
+Instagram
+
+Example:
+
+https://facebook.com/sofcoresystems
+https://linkedin.com/company/sofcoresystems
+https://twitter.com/sofcoresystems
+https://instagram.com/sofcoresystems
+
+These should be included in:
+
+StructuredData → sameAs field.
+
+---
+
+# 5 — Create optimal image structure
+
+Create a clean image folder structure inside the **public directory**.
+
+```
+public/
+│
+├── favicon.png
+├── og-image.jpg
+│
+└── images
+    ├── logo.png
+    ├── hero-bg.webp
+    ├── services
+    └── projects
+```
+
+Create image paths in the code so images can be added **locally from the project**, not external URLs.
+
+Example usage:
+
+```
+/images/logo.png
+/images/hero-bg.webp
+/images/services/web-development.webp
+```
+
+---
+
+# 6 — Logo handling
+
+Configure the logo to load **locally from the project files**.
+
+Example path:
+
+```
+/images/logo.png
+```
+
+Do not use external image URLs.
+
+Ensure the logo is used in:
+
+• navbar
+• footer
+• structured data schema
+• OpenGraph metadata if needed
+
+---
+
+# 7 — Footer logo placeholder
+
+Modify the Footer component to include a dedicated logo container.
+
+Example structure:
+
+```
+<div class="footer-logo">
+  <img src="/images/logo.png" alt="SOFCore Systems Logo">
+</div>
+```
+
+Ensure the image path points to a **local file inside the project**, so I can replace the image directly.
+
+---
+
+# 8 — OpenGraph image
+
+Create an OG image placeholder.
+
+Path:
+
+```
+/og-image.jpg
+```
+
+Recommended size:
+
+1200x630
+
+Ensure this image is referenced inside:
+
+SEO.tsx
+
+Example:
+
+```
+<meta property="og:image" content="https://sofcoresystems.com/og-image.jpg">
+```
+
+---
+
+# 9 — Favicon configuration
+
+Ensure the favicon loads from:
+
+```
+/favicon.png
+```
+
+And is referenced in `index.html`.
+
+---
+
+# 10 — Performance and SEO best practices
+
+Make sure the following are implemented:
+
+• image alt attributes
+• semantic HTML structure
+• proper heading hierarchy (H1 → H2 → H3)
+• optimized meta descriptions
+• OpenGraph and Twitter cards
+• canonical URLs
+• structured data validation
+
+The goal is to make the website **technically optimized for search engines and ready for high ranking**.
+
+---
+
+Return the final result with:
+
+1️⃣ sitemap.xml
+2️⃣ updated index.html if required
+3️⃣ footer modification
+4️⃣ image structure
+5️⃣ any SEO improvements applied

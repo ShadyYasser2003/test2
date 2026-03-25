@@ -1,0 +1,54 @@
+تمام شغل الـ fallback ممتاز مؤقتًا ✅
+بس أنا محتاج Testimonials تبقى CMS-driven بالكامل من الداشبورد عندي (نفس مكان الصفحات/التصنيفات/المشاريع).
+
+الهدف النهائي:
+
+أقدر أضيف / أعدل / أمسح آراء العملاء من لوحة التحكم (Admin Dashboard) هنا.
+
+اللي يظهر في صفحة Testimonials والـ slider يكون من الداشبورد فقط.
+
+الـ Demo/Fallback يكون اختياري ومقفول في الإنتاج (مثلاً: يظهر فقط في dev أو لو فعلت setting اسمه use_demo_testimonials).
+
+المطلوب تنفيذه:
+
+إضافة قسم جديد في الداشبورد في السايدبار: آراء العملاء (Testimonials)
+
+List page: جدول يعرض (الاسم، الشركة، التقييم، اللغة/الحالة، ترتيب، آخر تعديل) + أزرار (Edit / Delete)
+
+Add/Edit form بنفس ستايل فورم التصنيفات:
+
+الاسم عربي/إنجليزي
+
+الوظيفة/Role عربي/إنجليزي
+
+الشركة Company (اختياري)
+
+التعليق Comment عربي/إنجليزي
+
+Rating (1–5)
+
+Avatar URL (اختياري)
+
+الحالة Active/Inactive
+
+الترتيب Order
+
+قاعدة البيانات:
+
+إنشاء جدول testimonials في Supabase + RLS policies مناسبة للـ admin
+
+الـ Frontend:
+
+صفحة Testimonials تجلب البيانات من testimonialsApi.getAll() وتعرض فقط الـ active مرتّبة حسب order
+
+الـ slider infinite + pause on hover يفضل كما هو
+
+إلغاء الاعتماد على demo data:
+
+لو الجدول فاضي: اعرض “No testimonials yet” (أو skeleton) بدل بيانات وهمية
+
+إلا إذا use_demo_testimonials=true في settings
+
+ملاحظة مهمة: أنا هضيف البيانات بنفسي من الداشبورد، فمحتاج كل شيء يكون CRUD كامل.
+
+نفّذ ده بالكامل لو سمحت.
